@@ -58,7 +58,7 @@ See the illustrated guide (German/English): [How_to_open__Wie_öffnen.pdf](docs/
 
 It shows:
 - how to open the housing (remove screw and plastic locking tabs)
-- how to unplug the battery and remove the internal screws
+- how to unplug the light and remove the internal screws
 - how to reach the microSD card from the front
 - how to pull the card out with tweezers **without damaging the foam rubber holder**
 
