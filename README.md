@@ -1,4 +1,4 @@
-# CoinTunes PC (by Mors)
+﻿# CoinTunes PC (by Mors)
 
 **English** | [Deutsch](README.de.md)
 
