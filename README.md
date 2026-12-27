@@ -70,7 +70,7 @@ It shows:
    - Power the box **off** before removing the SD card.
    - Open the box as shown in [How_to_open__Wie_öffnen.pdf](docs/How_to_open__Wie_öffnen.pdf), remove the card carefully with tweezers and do not damage the foam holder.
    - Copy the **entire** SD card to a folder on your PC (all folders and `system\` files).
-   - Alternatively make a `_rea_backup` copy of `system\file_list.info`, `system\play_list.info` and the coin `chapter.info` files before experimenting.
+   - Alternatively make a `_backup` copy of `system\file_list.info`, `system\play_list.info` and the coin `chapter.info` files before experimenting.
 2. **Keep the backup until you are sure everything works.** The box writes its lists (`system/file_list.info`, `system/play_list.info`) while adding/deleting titles. If this is interrupted, these files can end up at 0 bytes and the box can no longer show the coin list.
 3. **Do not power off the box during uploads, deletes or list rewrites.** Wait until the app reports completion and the box answers the coin list again. A busy box may take several minutes.
 4. **If the coin list stops loading:** leave the box running for a few minutes first. If it does not recover, power it off, back up the card again and restore the last working SD backup or rebuild the lists from the backup/`chapter.info` files.
