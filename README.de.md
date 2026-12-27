@@ -58,7 +58,7 @@ Bebilderte Anleitung (Deutsch/Englisch): [How_to_open__Wie_öffnen.pdf](docs/How
 
 Sie zeigt:
 - Gehäuse öffnen (Schraube entfernen, Kunststoffnasen lösen)
-- Akku abstecken und die inneren Schrauben entfernen
+- Licht abstecken und die inneren Schrauben entfernen
 - Zugang zur microSD-Karte von vorne
 - SD-Karte mit Pinzette herausziehen, **ohne den Moosgummihalter zu beschädigen**
 
