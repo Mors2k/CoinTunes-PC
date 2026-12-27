@@ -70,7 +70,7 @@ Sie zeigt:
    - Box vor dem Entnehmen der SD-Karte **ausschalten**.
    - Box wie in [How_to_open__Wie_öffnen.pdf](docs/How_to_open__Wie_öffnen.pdf) geöffnet, Karte vorsichtig mit Pinzette entnehmen; Moosgummihalter nicht beschädigen.
    - Die **komplette** SD-Karte in einen Ordner auf dem PC kopieren (alle Ordner und `system\`-Dateien).
-   - Alternativ vor Experimenten eine `_rea_backup`-Kopie von `system\file_list.info`, `system\play_list.info` und den `chapter.info`-Dateien der Münzen anlegen.
+   - Alternativ vor Experimenten eine `_backup`-Kopie von `system\file_list.info`, `system\play_list.info` und den `chapter.info`-Dateien der Münzen anlegen.
 2. **Backup aufbewahren, bis alles sicher funktioniert.** Die Box schreibt ihre Listen (`system/file_list.info`, `system/play_list.info`) beim Hinzufügen/Löschen von Titeln. Wird das unterbrochen, können diese Dateien 0 Byte groß werden und die Box zeigt keine Münzliste mehr an.
 3. **Box während Uploads, Löschvorgängen oder Listen-Neuschreibens nicht ausschalten.** Warten, bis die App fertig ist und die Box wieder auf die Münzliste antwortet. Eine beschäftigte Box braucht manchmal mehrere Minuten.
 4. **Wenn die Münzliste nicht mehr lädt:** erst einige Minuten warten. Wenn es nicht besser wird: Box ausschalten, Karte erneut sichern und das letzte funktionierende SD-Backup zurückspielen bzw. die Listen aus Backup/`chapter.info` neu aufbauen.
